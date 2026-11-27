@@ -1,0 +1,17 @@
+{
+  "name": "codex-bridge",
+  "displayName": "ACB (Antigravity Codex Bridge)",
+  "version": "1.0.0",
+  "author": {
+    "name": "dailg-g",
+    "url": "https://github.com/dailg-g"
+  },
+  "repository": "https://github.com/dailg-g/ACB",
+  "description": "ACB (Antigravity Codex Bridge) — Zero-dependency Antigravity MCP plugin to dispatch and coordinate tasks with your local OpenAI Codex CLI, featuring same-workspace write-scope locks, multi-turn resume, Windows Store Codex auto-discovery, and zero-quota health checks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run codex_doctor to check my local Codex CLI and MCP readiness",
+    "Dispatch a scoped coding task in this workspace to local Codex",
+    "Resume my latest codex-bridge job for follow-up revisions"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "codex-bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "CODEX_BRIDGE_MAX_CONCURRENT": "2",
+        "CODEX_BRIDGE_MAX_SERIAL": "1"
+      }
+    }
+  }
+}
